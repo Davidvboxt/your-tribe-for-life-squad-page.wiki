@@ -23,11 +23,11 @@ Het was een leuke ervaring waarbij wij als 2de jaars en zij als 1ste jaar veel v
 ### Do's en Dont's
 
 **Do's**
-Hou de sfeer gezellig en positief.
-Hou de uitleg simpel.
-Geef ze de kans om hun denkwijzen uit te leggen.
+* Hou de sfeer gezellig en positief.
+* Hou de uitleg simpel.
+* Geef ze de kans om hun denkwijzen uit te leggen.
 
 **Don't**
-Niet naar hun luisteren.
-Niet hun onderbreken.
-Niet de focus leggen op een iemand maar ervoor te zorgen dat de groep gezamenlijk mee kijkt.
+* Niet naar hun luisteren.
+* Niet hun onderbreken.
+* Niet de focus leggen op een iemand maar ervoor te zorgen dat de groep gezamenlijk mee kijkt.
