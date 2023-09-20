@@ -25,9 +25,17 @@ Het doel om te leren werken met de framework prismic en sveltkit is ons allemaal
 
 **1. Wat ging goed?**
 
-1. Iedereen heeft een eigen taak gekregen en dat kunnen volbrengen
-2. Iedereen is elke dag op tijd gekomen
-3. Als iemand ergens tegen liep vroeg hij hulp aan de andere teamleden
+**Rayan**
+
+Iedereen heeft een eigen taak gekregen en dat kunnen volbrengen
+
+**Mohamed** 
+
+Iedereen is elke dag op tijd gekomen
+
+**David** 
+
+Als iemand ergens tegen liep vroeg hij hulp aan de andere teamleden
 
 **2. Wat kan er beter?**
 
