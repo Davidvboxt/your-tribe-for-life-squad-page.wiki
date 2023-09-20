@@ -31,14 +31,14 @@ Het doel om te leren werken met de framework prismic en sveltkit is ons allemaal
 
 **2. Wat kan er beter?**
 
-Rayan
+**Rayan**
 
 Plannen van wanneer wat af moet.
 
-Mohamed 
+**Mohamed** 
 
 Planning maken van wanneer wat afkomt en meer deadlines instellen.
 
-David 
+**David** 
 
 Planning maken van wanneer wat afkomt en meer deadlines instellen.
