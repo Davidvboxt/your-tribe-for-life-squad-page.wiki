@@ -1,5 +1,3 @@
-# Onze Wiki
-
 ## Analyseren 
 
 ## User Story
