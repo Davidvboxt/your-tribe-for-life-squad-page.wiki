@@ -12,10 +12,10 @@ We tekende gezamelijk de data model uit op een white board. Hierin vertaalde we 
 ## Ontwerpen
 Voor de squadpage hebben wij wat ideeen uitgewerkt op papier, zo ontstond er een definitief ontwerp die is uitgewerkt in figma.
 
-<img width="500" alt="Schermafbeelding 2023-09-21 om 16 38 08" src="https://github.com/Davidvboxt/your-tribe-for-life-squad-page/assets/112861069/04
+<img width="500" alt="Schermafbeelding 2023-09-21 om 16 38 08" src="https://github.com/Davidvboxt/your-tribe-for-life-squad-page/assets/112861069/044ea31e-cde1-43f9-8fff-51134e389ad4">
 
 <img width="500" alt="Schermafbeelding 2023-09-21 om 16 38 38" src="https://github.com/Davidvboxt/your-tribe-for-life-squad-page/assets/112861069/8ad44c9d-3dca-494c-8cf4-88628bef9ca6">
-4ea31e-cde1-43f9-8fff-51134e389ad4">
+
 
 
 
