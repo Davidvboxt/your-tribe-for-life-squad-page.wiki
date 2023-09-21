@@ -22,6 +22,96 @@ Voor de squadpage hebben wij wat ideeen uitgewerkt op papier, zo ontstond er een
 ## Bouwen
 bijvoorbeeld: toepassen van webtechnologie (HTML, CSS, JS), gebruik van tooling, werken volgens conventies en wetgeving, documenteren en bijhouden van een changelog.
 
+**Mohamed:**
+Voor het bouwen moesten we eerst alles klaarmaken met de slicemachine en prismic.
+
+Nadat dit gebeurd was heb ik de juiste mappen kunnen pullen uit github en ben ik daarna aan de slag gegaan met de navigatie slice. Ik heb een console.log gedaan van de slice zodat je dan als je gaat inspecteren en je in de console kijkt je het object kan zien met alle gegevens die zijn meegegeven. Zo kon ik makkelijk alle gegevens laten zien die opgehaald worden vanuit prismic.
+
+```js
+<script>
+	/** @type {import("@prismicio/client").Content.NavbarSlice} */
+	export let slice;
+
+	console.log(slice)
+</script>
+```
+
+Daarna ben ik in mijn Welkom slice verder te werk gegaan voor de content die ik uit prismic moest halen:
+
+```html
+<article class="allSquads">
+
+		
+			<article class="squadA">
+				<a class="link" href="/squad-a">
+					<img src={slice.items[0].squadimage.url} alt="">
+					<h1 class="squadNameA">{slice.items[0].squadname}</h1>
+				</a>
+			</article>
+		
+
+		<article class="squadB">
+			<a class="link" href="/squad-b">
+				<img src={slice.items[1].squadimage.url} alt="">
+				<h1 class="squadNameB">{slice.items[1].squadname}</h1>
+			</a>
+		</article>
+		
+	</article>
+```
+
+Daarnaast heb ik in mijn styling gebruik gemaakt van custom properties, media queries, keyframes en ben ik vanuit mobile form te werk gegaan na Krijn mij hierop aanwees. 
+
+
+```css
+.navItem:hover{
+  animation-name: scale;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes scale {
+0%{
+  scale: 1;
+  color: white;
+}
+
+100% {
+    scale: 1.3;
+	color: aqua;
+  }
+}
+```
+
+```css
+@media (max-width: 760px){
+  .allSquads{
+      display: flex;
+      flex-direction: column;
+  }
+}
+
+@media (min-width: 460px){
+  .title{
+      margin-left: 40%;
+  }
+}
+```
+
+```css
+:root{
+	--textColor: white;
+	--backgroundColor: black;
+	--borderColor: red;
+	--squadBorderColor: white;
+	--squadBorderSize: 2px;
+	--borderSize: 3px;
+}
+```
+
+
+
+
 ## Integreren
 bijvoorbeeld: publiceren, live zetten, uploaden naar de server, toevoegen in een bestaand systeem, ftp-en.
 Testen - bijvoorbeeld: Unit testing (TDD), System test, User test, device lab test, A\B testing.
