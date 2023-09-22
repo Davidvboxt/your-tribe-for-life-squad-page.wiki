@@ -126,6 +126,7 @@ Daarnaast heb ik in mijn styling gebruik gemaakt van custom properties, media qu
 
 ## Integreren
 We hebben ons project een live url gegeven dmv vercel. 
+
 https://your-tribe-for-life-squad-page-dnmq85k63-davidvboxt.vercel.app/
 
 ## Testen
