@@ -125,5 +125,21 @@ Daarnaast heb ik in mijn styling gebruik gemaakt van custom properties, media qu
 
 
 ## Integreren
-bijvoorbeeld: publiceren, live zetten, uploaden naar de server, toevoegen in een bestaand systeem, ftp-en.
-Testen - bijvoorbeeld: Unit testing (TDD), System test, User test, device lab test, A\B testing.
+We hebben ons project een live url gegeven dmv vercel. 
+https://your-tribe-for-life-squad-page-dnmq85k63-davidvboxt.vercel.app/
+
+## Testen
+
+We hebben een lighthouse test uitgevoerd op basis van toegankelijkheid. Hieruit kwam een score van 96.
+
+<img width="380" alt="Schermafbeelding 2023-09-22 om 13 42 08" src="https://github.com/Davidvboxt/your-tribe-for-life-squad-page/assets/112861069/f0f940e2-6062-4671-80c7-400a508659ef">
+
+Verder hebben wij een performance test gedaan, hieruit kwam een score van 94. 
+
+<img width="521" alt="Schermafbeelding 2023-09-22 om 13 43 55" src="https://github.com/Davidvboxt/your-tribe-for-life-squad-page/assets/112861069/9db5298c-e816-48a7-83c0-89c5a8c5e333">
+
+Als laatst hebben wij gekeken of de website responsive is. Dit is zeker het geval, de website is te zien op mobile, tablet en desktop. 
+
+
+
+
