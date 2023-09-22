@@ -121,7 +121,7 @@ Daarnaast heb ik in mijn styling gebruik gemaakt van custom properties, media qu
 }
 ```
 
-David: Om de data van de members uit prismic te halen moest ik een manier verzinnen om zit zo efficiënt mogelijk te doen. Een loop zou voor mij de beste optie zijn. Omdat sveltkit nog nieuw van mij was en wist dat een for each loop een een andere manier gebouwd moest worden dan normaal ging ik proberen uit te vogelen hoe ik dit kon bouwen. 
+**David:** Om de data van de members uit prismic te halen moest ik een manier verzinnen om zit zo efficiënt mogelijk te doen. Een loop zou voor mij de beste optie zijn. Omdat sveltkit nog nieuw van mij was en wist dat een for each loop een een andere manier gebouwd moest worden dan normaal ging ik proberen uit te vogelen hoe ik dit kon bouwen. 
 
 Ik zette in mijn script een console.log(slice). Hierdoor kreeg ik alle data van prismic on mijn console te zien. Nu kon in aan de hand van de console zien wat de pad was naar een specifieke data.
 
