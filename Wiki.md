@@ -17,6 +17,18 @@ Voor de squadpage hebben wij wat ideeen uitgewerkt op papier, zo ontstond er een
 <img width="500" alt="Schermafbeelding 2023-09-21 om 16 38 38" src="https://github.com/Davidvboxt/your-tribe-for-life-squad-page/assets/112861069/8ad44c9d-3dca-494c-8cf4-88628bef9ca6">
 
 
+**Schetsen**
+
+Dit is de homepagina schets:
+
+<img width="353" alt="image" src="https://github.com/Davidvboxt/your-tribe-for-life-squad-page/assets/34092733/d10f37af-bc17-4120-a9a4-07b63ab5319f">
+
+
+Dit is de squadpagina schets:
+
+<img width="350" alt="image" src="https://github.com/Davidvboxt/your-tribe-for-life-squad-page/assets/34092733/bf737169-a319-419f-b0d1-83ad4bd6ce40">
+
+
 
 
 ## Bouwen
